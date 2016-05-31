@@ -1,4 +1,4 @@
-require this package by running `composer require rtler/laravel-oauth2`
+require this package by running `composer require rtler/laravel-oauth2-server`
 
 then add `Oauth2ServiceProvider` into serviceProviders
 * laravel in config\app.php add this
