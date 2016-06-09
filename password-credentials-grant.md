@@ -11,18 +11,24 @@ first add a client into oauth_clients table, with this datas:
 
 then make route like getAccessToken and add this into it
 ```php
-// ['password'] shows which grant is active
-$response = Oauth2Server::makeAuthorizationServer(['password'])->respondToAccessTokenRequest($request, $response);
+<?php
+namespace App\Http\Controllers;
 
-// this part use to chenge AuthorizationServer's response
-// if you don't need to change it you can return $response
-$oauthResponse = new JsonRespondManipulator($response);
-$oauthResponse->editBody(function ($data) {
-    $data['test'] = 'testing';
-    return $data;
-});
+use Psr\Http\Message\ResponseInterface;
+use Psr\Http\Message\ServerRequestInterface;
+use RTLer\Oauth2\Facade\Oauth2Server;
 
-return $oauthResponse->getRespond();
+class OAuthController extends Controller
+{
+
+    public function postAccessToken(ServerRequestInterface $request, ResponseInterface $response)
+    {
+        // ['password'] shows which grant is active
+        $response = Oauth2Server::makeAuthorizationServer(['password', 'client_credentials'])
+            ->respondToAccessTokenRequest($request, $response);
+        return $response;
+    }
+}
 ```
 
 [see Flow](https://oauth2.thephpleague.com/authorization-server/resource-owner-password-credentials-grant/#flow)
