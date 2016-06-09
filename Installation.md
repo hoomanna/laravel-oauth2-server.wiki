@@ -26,7 +26,7 @@ then add middleware
 ```php
 protected $routeMiddleware = [
   ...
-  'oauth2' => \RTLer\Oauth2\Middleware\ResourceServerMiddleware::class,
+  'oauth' => \RTLer\Oauth2\Middleware\ResourceServerMiddleware::class,
   ...
 ]
 ```
