@@ -24,7 +24,7 @@ class OAuthController extends Controller
     public function postAccessToken(ServerRequestInterface $request, ResponseInterface $response)
     {
         // ['password'] shows which grant is active
-        $response = Oauth2Server::makeAuthorizationServer(['password', 'client_credentials'])
+        $response = Oauth2Server::makeAuthorizationServer(['password'])
             ->respondToAccessTokenRequest($request, $response);
         return $response;
     }
