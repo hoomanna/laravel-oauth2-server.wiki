@@ -10,3 +10,4 @@
 
 * [Securing your API](https://github.com/RTLer/laravel-oauth2-server/wiki/Securing-your-API)
 * [customize oauth2 response](https://github.com/RTLer/laravel-oauth2-server/wiki/customize-oauth2-response)
+* [custom bearers](https://github.com/RTLer/laravel-oauth2-server/wiki/custom-bearers)
