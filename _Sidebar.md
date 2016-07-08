@@ -5,6 +5,7 @@
 * [Which Grant?](https://github.com/RTLer/laravel-oauth2-server/wiki/Which-Grant%3F)
 * [password credentials grant](https://github.com/RTLer/laravel-oauth2-server/wiki/password-credentials-grant)
 * [client credentials grant](https://github.com/RTLer/laravel-oauth2-server/wiki/client-credentials-grant)
+* [Refresh token grant](https://github.com/RTLer/laravel-oauth2-server/wiki/Refresh-token-grant)
 
 ***
 
